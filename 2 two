@@ -1,0 +1,8 @@
+-- Q2: Get product details with their product line
+SELECT 
+    p.productName, 
+    p.productVendor, 
+    pl.productLine
+FROM products p
+LEFT JOIN productlines pl
+    ON p.productLine = pl.productLine;
